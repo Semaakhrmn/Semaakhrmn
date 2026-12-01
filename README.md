@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Semanur! 👋
+Management Information Systems Student
 
-<!--
-**Semaakhrmn/Semaakhrmn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm interested in Web and Mobile Application Development.
 
-Here are some ideas to get you started:
+🌱 *Currently Learning*
+- HTML
+- CSS
+- Dart
+- Flutter
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ *About Me*
+- I'm passionate about learning new technologies.
+- I enjoy creating projects and improving my coding skills.
+- I'm exploring both web and mobile development.
+
+*My Goals*
+- Become a skilled Web & Mobile Developer.
+- Build useful and user-friendly applications.
+- Keep learning and growing in software development.
+
+*Let's Connect!*
+- GitHub: [@Semaakhrmn](https://github.com/Semaakhrmn)
+
